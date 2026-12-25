@@ -21,6 +21,8 @@ Tủ sách riêng của bạn trên điện thoại và máy tính: đọc sách
 1. Mở file EXE vừa tải.
 2. Windows có thể hiện "Windows protected your PC" vì bộ cài chưa có chữ ký số. Nếu bạn tải đúng từ trang này, bấm **More info**, rồi **Run anyway**.
 
+**Cập nhật sau này:** từ bản 7.2.0, app tự báo khi có bản mới, bấm **Cập nhật** là được. Bản cũ hơn cần tải và cài đè một lần từ trang này; sách, ghi chú và nhật ký được giữ nguyên.
+
 Muốn chắc file không bị sửa, so mã SHA-256 ghi ở [trang phát hành](https://github.com/LutaAI/Lutabook/releases/latest).
 
 ## App làm được gì
