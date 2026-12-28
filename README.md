@@ -1,46 +1,56 @@
-![LutaBook: đọc sách, nghe sách và học tiếng Anh](anh/feature-1024x500.png)
+![LutaBook: read, listen, learn English and keep a diary](images/banner.png)
 
 # LutaBook
 
-Tủ sách riêng của bạn trên điện thoại và máy tính: đọc sách, nghe sách bằng giọng Việt, học tiếng Anh và viết nhật ký. Miễn phí, không quảng cáo, không cần tài khoản.
+Your own library on your phone and PC. Read books, listen to them, learn English and keep a diary. Free, no ads, no account.
 
-## Tải về
+## Download
 
-| Máy của bạn | Tải file |
+| Your device | File |
 |---|---|
-| **Điện thoại, máy tính bảng Android** (Android 8 trở lên, chip 64 bit) | [**LutaBook-Android.apk**](https://github.com/LutaAI/Lutabook/releases/latest/download/LutaBook-Android.apk) |
-| **Máy tính Windows** (Windows 10 trở lên, 64 bit) | [**LutaBook-Windows.exe**](https://github.com/LutaAI/Lutabook/releases/latest/download/LutaBook-Windows.exe) |
+| **Android phone or tablet** (Android 8 or later, 64-bit) | [**LutaBook-Android.apk**](https://github.com/LutaAI/Lutabook/releases/latest/download/LutaBook-Android.apk) |
+| **Windows PC** (Windows 10 or later, 64-bit) | [**LutaBook-Windows.exe**](https://github.com/LutaAI/Lutabook/releases/latest/download/LutaBook-Windows.exe) |
 
-## Cách cài
+## What it does
 
-**Android**
-1. Mở file APK vừa tải.
-2. Nếu máy hỏi, cho phép trình duyệt cài ứng dụng từ nguồn này, rồi bấm **Cài đặt**. Máy hỏi vì app chưa có trên Google Play.
+- **Read.** Opens EPUB, PDF, TXT, DOCX, MOBI, AZW3, FB2 and CBZ. Pages curl under your finger like real paper. Choose the paper, the typeface, light or dark, and large text.
+- **Scanned PDFs become real text.** One tap recognises the words on the page, so you can enlarge them, listen to them and look them up.
+- **Listen.** Natural Vietnamese voices run on the device and work offline once downloaded. The words light up as they are read. Add background music, set a sleep timer, or export a book as an audiobook.
+- **Learn English.** Tap a word to see its meaning in Vietnamese and English, read two languages side by side, save words and review them.
+- **Write.** A diary with drawings, photos, voice notes, a password lock and an old typewriter to type on.
+- **Arrange.** A 3D bookcase for your books, with over 40 objects to place among them.
 
-**Windows**
-1. Mở file EXE vừa tải.
-2. Windows có thể hiện "Windows protected your PC" vì bộ cài chưa có chữ ký số. Nếu bạn tải đúng từ trang này, bấm **More info**, rồi **Run anyway**.
-
-**Cập nhật sau này:** từ bản 7.2.0, app tự báo khi có bản mới, bấm **Cập nhật** là được. Bản cũ hơn cần tải và cài đè một lần từ trang này; sách, ghi chú và nhật ký được giữ nguyên.
-
-Muốn chắc file không bị sửa, so mã SHA-256 ghi ở [trang phát hành](https://github.com/LutaAI/Lutabook/releases/latest).
-
-## App làm được gì
-
-- **Đọc:** EPUB, PDF, TXT, DOCX, MOBI, AZW3, FB2, CBZ. Chọn màu giấy, kiểu chữ, cách lật trang, chế độ sáng, tối và chữ lớn.
-- **Nghe:** giọng đọc tiếng Việt chạy ngay trên máy, nghe được khi không có mạng sau khi tải giọng. Chữ sáng theo giọng đọc, có hẹn giờ tắt và nhạc nền.
-- **Học tiếng Anh:** chạm vào từ để xem nghĩa, đọc song ngữ, lưu từ và ôn lại.
-- **Nhật ký:** viết, vẽ, chèn ảnh, ghi âm, khoá bằng mật khẩu. Trên Android có thể chuyển ghi âm thành chữ.
-- **Riêng tư:** sách, ghi chú và nhật ký nằm trên máy của bạn.
+The app speaks Vietnamese and English. To switch, open **Me** (Cá nhân), then **Language** (Ngôn ngữ).
 
 | | | | |
 |---|---|---|---|
-| ![](anh/phone-1.png) | ![](anh/phone-2.png) | ![](anh/phone-3.png) | ![](anh/phone-4.png) |
+| ![A bookcase of your own](images/phone-1.jpg) | ![Pages that turn like paper](images/phone-2.jpg) | ![Listen, word by word](images/phone-3.jpg) | ![Tap a word to look it up](images/phone-4.jpg) |
+| ![Scans become real text](images/phone-5.jpg) | ![A diary with a typewriter](images/phone-6.jpg) | ![Every book in 3D](images/phone-7.jpg) | ![Pick up where you left off](images/phone-8.jpg) |
 
-Trợ lý đọc và vẽ minh hoạ là phần tuỳ chọn, cần khoá API của riêng bạn và nhà cung cấp có thể tính phí. App không kèm sách có bản quyền; hãy chỉ mở những sách bạn có quyền dùng.
+## Install
 
-## Góp ý và quyền riêng tư
+**Android**
+1. Open the APK you downloaded.
+2. If asked, allow your browser to install apps from this source, then tap **Install**. Android asks because the app is not on Google Play yet.
 
-- Góp ý, báo lỗi: lutabook.app@gmail.com
-- [Quyền riêng tư](https://sites.google.com/view/lutabook)
-- Giấy phép và ghi công các phần mềm, giọng đọc, từ điển, âm thanh: trong app, mục **Cá nhân**.
+**Windows**
+1. Open the EXE you downloaded.
+2. Windows may show "Windows protected your PC" because the installer is not signed yet. If you downloaded it from this page, choose **More info**, then **Run anyway**.
+
+**Updates.** The app tells you when a new version is out. Tap **Update** and your books, notes and diary stay as they are.
+
+To check that a file has not been changed, compare its SHA-256 with the one on the [release page](https://github.com/LutaAI/Lutabook/releases/latest).
+
+## Privacy
+
+Your books, notes and diary stay on your device. Text recognition also runs on the device; on Android it uses Google ML Kit, which sends usage figures to Google but not your pages. Read the [privacy policy](https://sites.google.com/view/lutabook).
+
+The reading assistant and the illustration tool are optional. They need your own API key, and the provider may charge for it.
+
+LutaBook does not come with copyrighted books. Please open only books you have the right to use.
+
+## Contact
+
+Feedback and bug reports: lutabook.app@gmail.com
+
+Licences and credits for software, voices, dictionaries and sounds are in the app, under **Me**.
