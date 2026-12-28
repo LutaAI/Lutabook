@@ -14,7 +14,7 @@ Your own library on your phone and PC. Read books, listen to them, learn English
 ## What it does
 
 - **Read.** Opens EPUB, PDF, TXT, DOCX, MOBI, AZW3, FB2 and CBZ. Pages curl under your finger like real paper. Choose the paper, the typeface, light or dark, and large text.
-- **Scanned PDFs become real text.** One tap recognises the words on the page, so you can enlarge them, listen to them and look them up.
+- **Scanned PDFs become real text.** One tap recognises the words on the page, Vietnamese accents included, so you can enlarge them, listen to them and look them up.
 - **Listen.** Natural Vietnamese voices run on the device and work offline once downloaded. The words light up as they are read. Add background music, set a sleep timer, or export a book as an audiobook.
 - **Learn English.** Tap a word to see its meaning in Vietnamese and English, read two languages side by side, save words and review them.
 - **Write.** A diary with drawings, photos, voice notes, a password lock and an old typewriter to type on.
@@ -43,7 +43,7 @@ To check that a file has not been changed, compare its SHA-256 with the one on t
 
 ## Privacy
 
-Your books, notes and diary stay on your device. Text recognition also runs on the device; on Android it uses Google ML Kit, which sends usage figures to Google but not your pages. Read the [privacy policy](https://sites.google.com/view/lutabook).
+Your books, notes and diary stay on your device. Text recognition also runs on the device, so your pages never leave it. Read the [privacy policy](https://sites.google.com/view/lutabook).
 
 The reading assistant and the illustration tool are optional. They need your own API key, and the provider may charge for it.
 
